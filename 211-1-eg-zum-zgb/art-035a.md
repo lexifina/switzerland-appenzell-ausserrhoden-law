@@ -4,3 +4,5 @@
 3 Die kantonale Stiftungsaufsicht steht unter der Aufsicht des Departementes Inneres und Sicherheit. Dieses kann geeignete Dritte zur Aufgabenerfüllung beiziehen oder – mit Genehmigung des Regierungsrates – die Aufgabe geeigneten Dritten übertragen.
 4 Der Regierungsrat ist befugt, ergänzende Vorschriften über die Stiftungsaufsicht zu erlassen.
 5 Die in den Abs. 1 und 2 genannten Aufgaben können im Rahmen einer Interkantonalen Vereinbarung vom Kantonsrat auch einer Aufsichtsbehörde eines anderen Kantons oder einer gemeinsamen Einrichtung des öffentlichen Rechts übertragen werden.
+(2.3.) Dritter Teil: Familienrecht
+(2.3.1.) A. Güterrechtsregister
