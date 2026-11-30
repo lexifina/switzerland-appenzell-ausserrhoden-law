@@ -1,6 +1,6 @@
 # How this repository was made (Appenzell Ausserrhoden)
 
-This file is written by the build on 2026-11-25, the day the source data was retrieved.
+This file is written by the build on 2026-11-30, the day the source data was retrieved.
 
 ## Sources
 
@@ -30,7 +30,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `145-52-anwaltsgesetz` | Gesetz über die Ausübung des Anwaltsberufes | 2 | 2011-01-01 to 2022-01-01 |
 | `146-1-datenschutzgesetz` | Gesetz über den Datenschutz | 4 | 2008-06-01 to 2025-01-01 |
 | `151-11` | Gemeindegesetz | 4 | 2011-01-01 to 2019-11-01 |
-| `211-1-eg-zum-zgb` | Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches | 7 | 2011-01-01 to 2026-01-01 |
+| `211-1-eg-zum-zgb` | Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches | 8 | 2011-01-01 to 2026-11-06 |
 | `211-2-beurkg` | Beurkundungsgesetz | 1 | 2010-02-01 to 2010-02-01 |
 | `213-121-eg-zum-bewg` | Gesetz über die Einführung des Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland | 2 | 2011-01-01 to 2016-01-01 |
 | `233-2` | Gesetz über die Gebühren in Verwaltungssachen | 1 | 2005-06-01 to 2005-06-01 |
@@ -273,21 +273,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `955-35-gsk` | Gesamtschweizerisches Geldspielkonkordat | 1 | 2021-01-01 to 2021-01-01 |
 | `956-111` | Auslagentarif für Eicharbeiten | 1 | 2008-12-02 to 2008-12-02 |
 
-The build made 486 commits:
+The build made 487 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 104 | baseline texts where the record starts |
-| 382 | named laws, court decisions and treaties |
+| 383 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 3 commits on the branch `zukunft`: laws not yet in force on 2026-11-25.
+- 3 commits on the branch `zukunft`: laws not yet in force on 2026-11-30.
 - 10 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 684 laws in the record.
-- 1019 tags.
+- 685 laws in the record.
+- 1021 tags.
 
 ## Dates
 
@@ -299,7 +299,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `f538b8a39700419192d9357aff9753bed418367d796d3d73e3f86516ca4579df` (5941578 bytes).
+- Corpus: sha256 `09f3643aac281980f9c3ccb793602860dc25a65883a28437333e2da0f2e67fa5` (6149969 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

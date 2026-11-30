@@ -628,7 +628,7 @@
      "text_as_of": null,
      "units": 199,
      "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/603",
-     "sha256": "99a539f88e45a09bab6e34d6234fe36dee231f5e75dff498f38d3e78ab508da7"
+     "sha256": "4050480e6a8b88705fa0b51c3164fb1966019708fefda47bf4d824c12cb1e2df"
     },
     {
      "from": "2012-06-01",
@@ -637,7 +637,7 @@
      "text_as_of": null,
      "units": 200,
      "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/730",
-     "sha256": "ca8698e0dd840baeed4fdcb0be0e9a05a4cfac1b40892152cd9563ed3167507d"
+     "sha256": "ea28fde03f0d0c2520dd6f542dff79d687448430f985c5e9cabb1ea62439767e"
     },
     {
      "from": "2013-01-01",
@@ -646,7 +646,7 @@
      "text_as_of": null,
      "units": 198,
      "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/903",
-     "sha256": "b2b01ade6697a44318be048a012cbf4de04b74f2eb11db50434a1d049057477f"
+     "sha256": "6750b2593cf8a0a73dae0bceb7fa561f3b2fc9893813f8351f73ac8eee3f60b9"
     },
     {
      "from": "2016-01-01",
@@ -655,7 +655,7 @@
      "text_as_of": null,
      "units": 198,
      "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1193",
-     "sha256": "2e7e830880b98fe650af330a2568fe5ff581ff2b74f06cc605719ae7092dd611"
+     "sha256": "59ff4c8941a76c6adc1a6f7b22ed3ee9d09b80fc6ed189746fb8c635cd4a3b79"
     },
     {
      "from": "2018-01-01",
@@ -664,7 +664,7 @@
      "text_as_of": null,
      "units": 198,
      "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1214",
-     "sha256": "06ba68c69594d36b7d3ba48bc7bf4e1685814d147817358c5c6a4b0b625673bd"
+     "sha256": "39805f6cd7b75ce13d0687379cb2697195a2960978f5b312619d50eff52fd105"
     },
     {
      "from": "2019-01-01",
@@ -673,16 +673,25 @@
      "text_as_of": null,
      "units": 198,
      "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1239",
-     "sha256": "33effe2f54a711aaadbe70355eb80365641201d194487ad4812e8996329ce73a"
+     "sha256": "3387e31bd25d2e7bdf8dc169aff74d2a9aa2961054505850e10c72209ba7b1a3"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-11-05",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 199,
+     "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1582",
+     "sha256": "fbe0b253f51110f6bf517e58619be4b45cd40ba24be59795c78d74a872e3aedc"
+    },
+    {
+     "from": "2026-11-06",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 199,
+     "units": 198,
      "source_url": "https://ar.clex.ch/api/de/texts_of_law/211.1",
-     "sha256": "db9932288338c34ee573b1286d31764f548c930533ebb8900b39d1595177d0f6"
+     "sha256": "af70494784fa5d9a6b66d793523249cf13116ef91ccb0383d896116e7e737a3f"
     }
    ]
   },
