@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Appenzell Ausserrhoden: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-02 05:32 UTC, Appenzell Ausserrhoden: Systematische Sammlung (ar.clex.ch): 68 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 65 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-03 05:38 UTC, Appenzell Ausserrhoden: Systematische Sammlung (ar.clex.ch): 45 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 65 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Appenzell Ausserrhoden: Systematische Sammlung (ar.clex.ch)](https://ar.clex.ch/) | `<act>/` | täglich | 2026-12-02 05:32 UTC | keine Änderung | beobachtet |
+| [Appenzell Ausserrhoden: Systematische Sammlung (ar.clex.ch)](https://ar.clex.ch/) | `<act>/` | täglich | 2026-12-03 05:38 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 05:37](checks/2026-12.md#ch-lexwork-appenzell-ausserrhoden-20261203t053755z) | lexwork-appenzell-ausserrhoden | 45 | 0 | 0 | 0 | 65 (0) | keine Änderung | — |
 | [2026-12-02 05:31](checks/2026-12.md#ch-lexwork-appenzell-ausserrhoden-20261202t053130z) | lexwork-appenzell-ausserrhoden | 68 | 0 | 0 | 0 | 65 (0) | keine Änderung | — |
 | [2026-12-01 05:40](checks/2026-12.md#ch-lexwork-appenzell-ausserrhoden-20261201t054055z) | lexwork-appenzell-ausserrhoden | 72 | 0 | 0 | 0 | 65 (0) | keine Änderung | — |
 | [2026-11-30 05:31](checks/2026-11.md#ch-lexwork-appenzell-ausserrhoden-20261130t053141z) | lexwork-appenzell-ausserrhoden | 104 | 0 | 1 | 0 | 65 (0) | Änderungen gefunden | [2](https://github.com/lexifina/switzerland-appenzell-ausserrhoden-law/compare/96a6de7f3deb...a70570c3d956) |
