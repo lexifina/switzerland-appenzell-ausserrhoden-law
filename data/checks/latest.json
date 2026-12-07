@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:31:27Z",
+ "generated": "2026-12-07T06:26:18Z",
  "latest": {
   "lexwork-appenzell-ausserrhoden|switzerland/appenzell-ausserrhoden/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 258,
     "source_in_scope": 258
    },
-   "check_id": "ch-lexwork-appenzell-ausserrhoden-20261206T054551Z",
+   "check_id": "ch-lexwork-appenzell-ausserrhoden-20261207T053959Z",
    "commits": null,
    "corpus": "switzerland/appenzell-ausserrhoden/acts",
    "error": null,
-   "finished": "2026-12-06T05:46:46Z",
+   "finished": "2026-12-07T05:40:59Z",
    "flags": [],
-   "gap": 67,
+   "gap": 65,
    "note": "ar.clex.ch: index of 332 acts (332 in force); held 258; 0 in force and in scope not held yet, 9 out of scope (land-use plans, concessions, directives, forms: as the builder), 65 published only as PDF; 37 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "332 entries, 332 in force (ar.clex.ch)",
    "source": "lexwork-appenzell-ausserrhoden",
-   "started": "2026-12-06T05:45:51Z",
+   "started": "2026-12-07T05:39:59Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 37,
-    "versions_checked": 108,
+    "versions_checked": 96,
     "versions_differ": 0
    }
   }
