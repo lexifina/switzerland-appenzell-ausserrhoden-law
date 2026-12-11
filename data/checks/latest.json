@@ -1,43 +1,25 @@
 {
- "generated": "2026-12-10T00:53:14Z",
+ "generated": "2026-12-11T15:07:27Z",
  "latest": {
   "lexwork-appenzell-ausserrhoden|switzerland/appenzell-ausserrhoden/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 37,
-    "current": 258,
-    "gone": 0,
-    "held": 258,
-    "not_at_source": 65,
-    "out_of_scope": 9,
-    "pending": 0,
-    "repo": 258,
-    "source_in_scope": 258
-   },
-   "check_id": "ch-lexwork-appenzell-ausserrhoden-20261210T000452Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-appenzell-ausserrhoden-20261211T150613Z",
    "commits": null,
    "corpus": "switzerland/appenzell-ausserrhoden/acts",
-   "error": null,
-   "finished": "2026-12-10T00:05:48Z",
+   "error": "RuntimeError: switzerland-appenzell-ausserrhoden-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:14Z",
    "flags": [],
-   "gap": 65,
-   "note": "ar.clex.ch: index of 332 acts (332 in force); held 258; 0 in force and in scope not held yet, 9 out of scope (land-use plans, concessions, directives, forms: as the builder), 65 published only as PDF; 37 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 0,
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 45,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -45,32 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "332 entries, 332 in force (ar.clex.ch)",
+   "snapshot": null,
    "source": "lexwork-appenzell-ausserrhoden",
-   "started": "2026-12-10T00:04:52Z",
+   "started": "2026-12-11T15:06:13Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [],
-    "held": 258,
-    "method": "each act compared this check (37 of 258: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from ar.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
-    "ok": true,
-    "swept": 37,
-    "versions_checked": 113,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
