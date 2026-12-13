@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-12T15:07:21Z",
+ "generated": "2026-12-13T15:07:46Z",
  "latest": {
   "lexwork-appenzell-ausserrhoden|switzerland/appenzell-ausserrhoden/acts": {
-   "attempt": 9,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-appenzell-ausserrhoden-20261212T150612Z",
+   "check_id": "ch-lexwork-appenzell-ausserrhoden-20261213T150612Z",
    "commits": null,
    "corpus": "switzerland/appenzell-ausserrhoden/acts",
    "error": "RuntimeError: switzerland-appenzell-ausserrhoden-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-12T15:06:13Z",
+   "finished": "2026-12-13T15:06:14Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-appenzell-ausserrhoden",
-   "started": "2026-12-12T15:06:12Z",
+   "started": "2026-12-13T15:06:12Z",
    "unexplained": 0,
    "verify": null
   }
